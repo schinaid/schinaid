@@ -38,9 +38,6 @@ Este repositório contém um pipeline bioinformático modular desenvolvido para 
 🔸 [`pipeline-somaticos-cgi`](https://github.com/schinaid/pipeline_somaticos_cgi)  
 Automatiza a submissão de variantes somáticas para análise pelo Cancer Genome Interpreter (CGI) usando a API oficial, obtendo resultados filtrados e processados em Python.
 
-🔸 [`kube-news`](https://github.com/schinaid/kube-news-docker/tree/feature/docker-compose)  
-Uma aplicação de notícias desenvolvida em NodeJS para demonstrar o uso de containers e Kubernetes. estou usando esse projeto para praticar o uso do compose
-
 🔸 [`RAG-Para-python-iniciante`](https://github.com/schinaid/pece.topicos_avancados.python_basico_RAG)  
 Projeto de desenvolvimento de um RAG Retrieval-Augmented Generation para ajudar iniciantes em python a programar para isso o RAG foi treinado usando todos os dados da documentação oficial do python e suas PEPs
 
